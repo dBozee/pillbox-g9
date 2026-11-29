@@ -3,8 +3,6 @@ game 'gta5'
 
 author 'lorenc'
 
-file 'stream_enhanced/v_int_40.ytyp'
-data_file 'DLC_ITYP_REQUEST' 'stream_enhanced/v_int_40.ytyp'
-
+this_is_a_map 'yes'
 
 client_script 'ipl.lua'
